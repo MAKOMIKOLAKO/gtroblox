@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0",
+  "building_id": "relation/3178622",
+  "name": "G. Wayne Clough Undergraduate Learning Commons",
+  "height": 20.0,
+  "floors": 5,
+  "min_height": 0.0,
+  "roof": "flat",
+  "roof_height": 2.5,
+  "roof_overhang": 0.0,
+  "roof_color": "#a9aca0",
+  "style": "Contemporary brick, glass curtain walls and metal sunshades",
+  "facades": [
+    {
+      "edge": -1,
+      "material": "Brick",
+      "color": "#a06b50",
+      "window_spacing": 3.0,
+      "window_width": 2.7,
+      "window_height": 2.5,
+      "window_style": "ribbon",
+      "columns": 0,
+      "sunshade_depth": 0.75,
+      "vertical_fins": 0,
+      "window_floor_start": 0
+    },
+    {
+      "edge": 4,
+      "material": "Glass",
+      "color": "#688892",
+      "window_spacing": 3.0,
+      "window_width": 2.8,
+      "window_height": 3.2,
+      "window_style": "curtain",
+      "columns": 0,
+      "sunshade_depth": 1.1,
+      "vertical_fins": 3,
+      "window_floor_start": 0
+    },
+    {
+      "edge": 8,
+      "material": "Glass",
+      "color": "#688892",
+      "window_spacing": 3.0,
+      "window_width": 2.8,
+      "window_height": 3.2,
+      "window_style": "curtain",
+      "columns": 0,
+      "sunshade_depth": 1.1,
+      "vertical_fins": 3,
+      "window_floor_start": 0
+    },
+    {
+      "edge": 12,
+      "material": "Glass",
+      "color": "#688892",
+      "window_spacing": 3.0,
+      "window_width": 2.8,
+      "window_height": 3.2,
+      "window_style": "curtain",
+      "columns": 0,
+      "sunshade_depth": 1.1,
+      "vertical_fins": 3,
+      "window_floor_start": 0
+    },
+    {
+      "edge": 16,
+      "material": "Glass",
+      "color": "#688892",
+      "window_spacing": 3.0,
+      "window_width": 2.8,
+      "window_height": 3.2,
+      "window_style": "curtain",
+      "columns": 0,
+      "sunshade_depth": 1.1,
+      "vertical_fins": 3,
+      "window_floor_start": 0
+    },
+    {
+      "edge": 23,
+      "material": "Glass",
+      "color": "#688892",
+      "window_spacing": 3.0,
+      "window_width": 2.8,
+      "window_height": 3.2,
+      "window_style": "curtain",
+      "columns": 0,
+      "sunshade_depth": 1.1,
+      "vertical_fins": 3,
+      "window_floor_start": 0
+    },
+    {
+      "edge": 28,
+      "material": "Glass",
+      "color": "#688892",
+      "window_spacing": 3.0,
+      "window_width": 2.8,
+      "window_height": 3.2,
+      "window_style": "curtain",
+      "columns": 0,
+      "sunshade_depth": 1.1,
+      "vertical_fins": 3,
+      "window_floor_start": 0
+    },
+    {
+      "edge": 6,
+      "material": "Metal",
+      "color": "#c4c9c6",
+      "window_spacing": 3.4,
+      "window_width": 1.7,
+      "window_height": 1.8,
+      "window_style": "none",
+      "columns": 0,
+      "sunshade_depth": 0.0,
+      "vertical_fins": 0,
+      "window_floor_start": 0
+    },
+    {
+      "edge": 10,
+      "material": "Metal",
+      "color": "#c4c9c6",
+      "window_spacing": 3.4,
+      "window_width": 1.7,
+      "window_height": 1.8,
+      "window_style": "none",
+      "columns": 0,
+      "sunshade_depth": 0.0,
+      "vertical_fins": 0,
+      "window_floor_start": 0
+    },
+    {
+      "edge": 14,
+      "material": "Metal",
+      "color": "#c4c9c6",
+      "window_spacing": 3.4,
+      "window_width": 1.7,
+      "window_height": 1.8,
+      "window_style": "none",
+      "columns": 0,
+      "sunshade_depth": 0.0,
+      "vertical_fins": 0,
+      "window_floor_start": 0
+    },
+    {
+      "edge": 18,
+      "material": "Metal",
+      "color": "#c4c9c6",
+      "window_spacing": 3.4,
+      "window_width": 1.7,
+      "window_height": 1.8,
+      "window_style": "none",
+      "columns": 0,
+      "sunshade_depth": 0.0,
+      "vertical_fins": 0,
+      "window_floor_start": 0
+    }
+  ],
+  "entrances": [
+    {
+      "edge": 4,
+      "fraction": 0.5,
+      "width": 4.0,
+      "canopy": true
+    },
+    {
+      "edge": 23,
+      "fraction": 0.5,
+      "width": 4.0,
+      "canopy": true
+    }
+  ],
+  "features": [
+    {
+      "kind": "roof_garden",
+      "x": 0.45,
+      "z": 0.5,
+      "width": 25.0,
+      "height": 0.5
+    }
+  ],
+  "signage": "CLOUGH COMMONS",
+  "signage_height": 4.15,
+  "source": "reviewed-reference",
+  "confidence": 0.72,
+  "evidence": [
+    "https://commons.wikimedia.org/wiki/File:G._Wayne_Clough_Undergraduate_Learning_Commons.jpg",
+    "https://commons.wikimedia.org/wiki/File:G._Wayne_Clough_Undergraduate_Learning_Commons_-_Georgia_Institute_of_Technology_-_DSC00776.JPG"
+  ]
+}

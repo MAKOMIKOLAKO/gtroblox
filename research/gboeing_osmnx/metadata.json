@@ -1,0 +1,13 @@
+{
+  "url": "https://github.com/gboeing/osmnx",
+  "branch": "main",
+  "sha": "af346c03401c3f6960ae84617061fa5108533183",
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "spdx_id": "MIT",
+    "url": "https://api.github.com/licenses/mit",
+    "node_id": "MDc6TGljZW5zZTEz"
+  },
+  "description": "Download, model, analyze, and visualize street networks and other geospatial features from OpenStreetMap."
+}

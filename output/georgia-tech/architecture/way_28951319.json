@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "building_id": "way/28951319",
+  "name": "Tech Tower",
+  "height": 27.0,
+  "floors": 6,
+  "min_height": 0.0,
+  "roof": "pyramidal",
+  "roof_height": 10.5,
+  "roof_overhang": 0.35,
+  "roof_color": "#647b76",
+  "style": "Square red-brick tower with steep pyramidal slate spire and white TECH lettering",
+  "facades": [
+    {
+      "edge": -1,
+      "material": "Brick",
+      "color": "#994f3c",
+      "window_spacing": 2.2,
+      "window_width": 1.1,
+      "window_height": 2.4,
+      "window_style": "punched",
+      "columns": 0,
+      "sunshade_depth": 0.0,
+      "vertical_fins": 0,
+      "window_floor_start": 3
+    }
+  ],
+  "entrances": [
+    {
+      "edge": 0,
+      "fraction": 0.5,
+      "width": 2.2,
+      "canopy": false
+    }
+  ],
+  "features": [
+    {
+      "kind": "parapet",
+      "x": 0.5,
+      "z": 0.5,
+      "width": 7.0,
+      "height": 1.0
+    }
+  ],
+  "signage": "T E C H",
+  "signage_height": 25.6,
+  "source": "reviewed-reference",
+  "confidence": 0.73,
+  "evidence": [
+    "https://commons.wikimedia.org/wiki/File:TechTower.jpg"
+  ]
+}

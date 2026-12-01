@@ -1,0 +1,219 @@
+{
+  "status": "inspected",
+  "inspected": true,
+  "studio_id": "44d80843-8a8c-42ae-a81e-a1da88c65068",
+  "imported_parts": 59558,
+  "captures": [
+    {
+      "building_id": "relation/3178620",
+      "image": "output\\georgia-tech\\validation\\relation_3178620-view-0.jpg",
+      "camera": [
+        519.626124995843,
+        271.66671428354095,
+        381.04086428266595
+      ],
+      "target": [
+        716.054696422843,
+        153.80957142734093,
+        184.61229285566597
+      ]
+    },
+    {
+      "building_id": "relation/3178620",
+      "image": "output\\georgia-tech\\validation\\relation_3178620-view-1.jpg",
+      "camera": [
+        912.483267849843,
+        271.66671428354095,
+        -11.81627857133401
+      ],
+      "target": [
+        716.054696422843,
+        153.80957142734093,
+        184.61229285566597
+      ]
+    },
+    {
+      "building_id": "relation/3178621",
+      "image": "output\\georgia-tech\\validation\\relation_3178621-view-0.jpg",
+      "camera": [
+        -960.4973257066017,
+        393.3471768539961,
+        650.9590399947923
+      ],
+      "target": [
+        -494.3921857103305,
+        113.68409285623338,
+        184.85389999852117
+      ]
+    },
+    {
+      "building_id": "relation/3178621",
+      "image": "output\\georgia-tech\\validation\\relation_3178621-view-1.jpg",
+      "camera": [
+        -28.28704571405939,
+        393.3471768539961,
+        -281.25123999774996
+      ],
+      "target": [
+        -494.3921857103305,
+        113.68409285623338,
+        184.85389999852117
+      ]
+    },
+    {
+      "building_id": "relation/3178622",
+      "image": "output\\georgia-tech\\validation\\relation_3178622-view-0.jpg",
+      "camera": [
+        -99.91428571348638,
+        372.3346928541642,
+        406.9043714253162
+      ],
+      "target": [
+        301.88033928329924,
+        131.2579178560928,
+        5.10974642853055
+      ]
+    },
+    {
+      "building_id": "relation/3178622",
+      "image": "output\\georgia-tech\\validation\\relation_3178622-view-1.jpg",
+      "camera": [
+        703.6749642800849,
+        372.3346928541642,
+        -396.68487856825504
+      ],
+      "target": [
+        301.88033928329924,
+        131.2579178560928,
+        5.10974642853055
+      ]
+    },
+    {
+      "building_id": "relation/3178630",
+      "image": "output\\georgia-tech\\validation\\relation_3178630-view-0.jpg",
+      "camera": [
+        260.37111428363136,
+        275.4851692835104,
+        357.4392821399976
+      ],
+      "target": [
+        512.9566642816106,
+        123.93383928472282,
+        104.8537321420183
+      ]
+    },
+    {
+      "building_id": "relation/3178630",
+      "image": "output\\georgia-tech\\validation\\relation_3178630-view-1.jpg",
+      "camera": [
+        765.5422142795899,
+        275.4851692835104,
+        -147.73181785596097
+      ],
+      "target": [
+        512.9566642816106,
+        123.93383928472282,
+        104.8537321420183
+      ]
+    },
+    {
+      "building_id": "way/28951319",
+      "image": "output\\georgia-tech\\validation\\way_28951319-view-0.jpg",
+      "camera": [
+        673.7657785660384,
+        285.3272964262888,
+        1108.3250214197049
+      ],
+      "target": [
+        870.1943499930384,
+        167.4701535700888,
+        911.8964499927048
+      ]
+    },
+    {
+      "building_id": "way/28951319",
+      "image": "output\\georgia-tech\\validation\\way_28951319-view-1.jpg",
+      "camera": [
+        1066.6229214200384,
+        285.3272964262888,
+        715.4678785657048
+      ],
+      "target": [
+        870.1943499930384,
+        167.4701535700888,
+        911.8964499927048
+      ]
+    },
+    {
+      "building_id": "way/42706123",
+      "image": "output\\georgia-tech\\validation\\way_42706123-view-0.jpg",
+      "camera": [
+        -233.90396285527163,
+        447.5821841392765,
+        -381.27729071123554
+      ],
+      "target": [
+        372.7283321398753,
+        83.60280714218831,
+        -987.9095857063825
+      ]
+    },
+    {
+      "building_id": "way/42706123",
+      "image": "output\\georgia-tech\\validation\\way_42706123-view-1.jpg",
+      "camera": [
+        979.3606271350222,
+        447.5821841392765,
+        -1594.5418807015294
+      ],
+      "target": [
+        372.7283321398753,
+        83.60280714218831,
+        -987.9095857063825
+      ]
+    },
+    {
+      "building_id": "way/42706709",
+      "image": "output\\georgia-tech\\validation\\way_42706709-view-0.jpg",
+      "camera": [
+        675.299111780312,
+        264.5464357835978,
+        1061.3081560629378
+      ],
+      "target": [
+        878.4688142786865,
+        142.64461428457315,
+        858.1384535645634
+      ]
+    },
+    {
+      "building_id": "way/42706709",
+      "image": "output\\georgia-tech\\validation\\way_42706709-view-1.jpg",
+      "camera": [
+        1081.6385167770609,
+        264.5464357835978,
+        654.9687510661889
+      ],
+      "target": [
+        878.4688142786865,
+        142.64461428457315,
+        858.1384535645634
+      ]
+    }
+  ],
+  "note": "Captured viewpoints do not establish similarity or acceptance. Inspect and/or evaluate against licensed references.",
+  "scene_sha256": "cf73eab02233d66cc2a63a2e0cf6886e6c8308452c86eae432aaea4e09f31f5e",
+  "capture_only": false,
+  "quantitative_acceptance": false,
+  "inspection_notes": [
+    "Reference images and actual Studio views inspected by the coding agent.",
+    "One architectural revision and one terrain seating correction followed the baseline.",
+    "No aligned-reference mask IoU or facade-patch score was established."
+  ],
+  "inspected_images": [
+    "relation_3178622-view-0.jpg",
+    "relation_3178622-view-1.jpg",
+    "way_28951319-view-1.jpg"
+  ],
+  "overview_image": "overview.jpg"
+}

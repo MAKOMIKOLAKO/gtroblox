@@ -1,0 +1,7 @@
+{
+  "building_records_measured": 291,
+  "median_relative_area_error": 3.20500275180456e-05,
+  "p95_relative_area_error": 0.004103425136863859,
+  "max_relative_area_error": 0.025259606707281643,
+  "note": "Actual exported wedge plan areas versus mapped outlines after mapped-part subtraction; 0.35 m topology-preserving simplification. This is geographic area validation, not photographic likeness."
+}

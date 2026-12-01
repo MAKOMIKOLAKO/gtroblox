@@ -1,0 +1,327 @@
+{
+  "$defs": {
+    "DistinctiveFeature": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "tower",
+            "cupola",
+            "clock",
+            "arcade",
+            "parapet",
+            "spire",
+            "roof_garden"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "x": {
+          "default": 0.5,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "X",
+          "type": "number"
+        },
+        "z": {
+          "default": 0.5,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Z",
+          "type": "number"
+        },
+        "width": {
+          "default": 4,
+          "maximum": 30,
+          "minimum": 1,
+          "title": "Width",
+          "type": "number"
+        },
+        "height": {
+          "default": 8,
+          "maximum": 60,
+          "minimum": 0.5,
+          "title": "Height",
+          "type": "number"
+        }
+      },
+      "required": [
+        "kind"
+      ],
+      "title": "DistinctiveFeature",
+      "type": "object"
+    },
+    "Entrance": {
+      "additionalProperties": false,
+      "properties": {
+        "edge": {
+          "minimum": 0,
+          "title": "Edge",
+          "type": "integer"
+        },
+        "fraction": {
+          "default": 0.5,
+          "maximum": 0.9,
+          "minimum": 0.1,
+          "title": "Fraction",
+          "type": "number"
+        },
+        "width": {
+          "default": 2.2,
+          "maximum": 8,
+          "minimum": 1,
+          "title": "Width",
+          "type": "number"
+        },
+        "canopy": {
+          "default": true,
+          "title": "Canopy",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "edge"
+      ],
+      "title": "Entrance",
+      "type": "object"
+    },
+    "Facade": {
+      "additionalProperties": false,
+      "properties": {
+        "edge": {
+          "default": -1,
+          "minimum": -1,
+          "title": "Edge",
+          "type": "integer"
+        },
+        "material": {
+          "default": "Brick",
+          "enum": [
+            "Brick",
+            "Concrete",
+            "Sandstone",
+            "Glass",
+            "Metal",
+            "WoodPlanks"
+          ],
+          "title": "Material",
+          "type": "string"
+        },
+        "color": {
+          "default": "#b68162",
+          "pattern": "^#[0-9a-fA-F]{6}$",
+          "title": "Color",
+          "type": "string"
+        },
+        "window_spacing": {
+          "default": 3.4,
+          "maximum": 12,
+          "minimum": 1.2,
+          "title": "Window Spacing",
+          "type": "number"
+        },
+        "window_width": {
+          "default": 1.7,
+          "maximum": 10,
+          "minimum": 0.4,
+          "title": "Window Width",
+          "type": "number"
+        },
+        "window_height": {
+          "default": 1.8,
+          "maximum": 6,
+          "minimum": 0.4,
+          "title": "Window Height",
+          "type": "number"
+        },
+        "window_style": {
+          "default": "punched",
+          "enum": [
+            "punched",
+            "ribbon",
+            "curtain",
+            "none"
+          ],
+          "title": "Window Style",
+          "type": "string"
+        },
+        "columns": {
+          "default": 0,
+          "maximum": 24,
+          "minimum": 0,
+          "title": "Columns",
+          "type": "integer"
+        },
+        "sunshade_depth": {
+          "default": 0,
+          "maximum": 3,
+          "minimum": 0,
+          "title": "Sunshade Depth",
+          "type": "number"
+        },
+        "vertical_fins": {
+          "default": 0,
+          "maximum": 40,
+          "minimum": 0,
+          "title": "Vertical Fins",
+          "type": "integer"
+        },
+        "window_floor_start": {
+          "default": 0,
+          "maximum": 60,
+          "minimum": 0,
+          "title": "Window Floor Start",
+          "type": "integer"
+        }
+      },
+      "title": "Facade",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "building_id": {
+      "title": "Building Id",
+      "type": "string"
+    },
+    "name": {
+      "title": "Name",
+      "type": "string"
+    },
+    "height": {
+      "maximum": 250,
+      "minimum": 2,
+      "title": "Height",
+      "type": "number"
+    },
+    "floors": {
+      "maximum": 60,
+      "minimum": 1,
+      "title": "Floors",
+      "type": "integer"
+    },
+    "min_height": {
+      "default": 0,
+      "maximum": 100,
+      "minimum": 0,
+      "title": "Min Height",
+      "type": "number"
+    },
+    "roof": {
+      "default": "flat",
+      "enum": [
+        "flat",
+        "gabled",
+        "hipped",
+        "pyramidal",
+        "skillion"
+      ],
+      "title": "Roof",
+      "type": "string"
+    },
+    "roof_height": {
+      "default": 2.5,
+      "maximum": 30,
+      "minimum": 0,
+      "title": "Roof Height",
+      "type": "number"
+    },
+    "roof_overhang": {
+      "default": 0,
+      "maximum": 4,
+      "minimum": 0,
+      "title": "Roof Overhang",
+      "type": "number"
+    },
+    "roof_color": {
+      "default": "#737d80",
+      "pattern": "^#[0-9a-fA-F]{6}$",
+      "title": "Roof Color",
+      "type": "string"
+    },
+    "style": {
+      "default": "stylized campus",
+      "title": "Style",
+      "type": "string"
+    },
+    "facades": {
+      "items": {
+        "$ref": "#/$defs/Facade"
+      },
+      "maxItems": 128,
+      "minItems": 1,
+      "title": "Facades",
+      "type": "array"
+    },
+    "entrances": {
+      "items": {
+        "$ref": "#/$defs/Entrance"
+      },
+      "maxItems": 16,
+      "title": "Entrances",
+      "type": "array"
+    },
+    "features": {
+      "items": {
+        "$ref": "#/$defs/DistinctiveFeature"
+      },
+      "maxItems": 20,
+      "title": "Features",
+      "type": "array"
+    },
+    "signage": {
+      "default": "",
+      "maxLength": 100,
+      "title": "Signage",
+      "type": "string"
+    },
+    "signage_height": {
+      "default": 4.15,
+      "maximum": 200,
+      "minimum": 1,
+      "title": "Signage Height",
+      "type": "number"
+    },
+    "source": {
+      "default": "fallback",
+      "enum": [
+        "osm",
+        "external-gis",
+        "fallback",
+        "vision",
+        "reviewed-reference"
+      ],
+      "title": "Source",
+      "type": "string"
+    },
+    "confidence": {
+      "default": 0.25,
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Confidence",
+      "type": "number"
+    },
+    "evidence": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 32,
+      "title": "Evidence",
+      "type": "array"
+    }
+  },
+  "required": [
+    "building_id",
+    "name",
+    "height",
+    "floors"
+  ],
+  "title": "Architecture",
+  "type": "object"
+}

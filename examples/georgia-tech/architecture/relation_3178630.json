@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "building_id": "relation/3178630",
+  "name": "Price Gilbert Memorial Library",
+  "height": 11.7,
+  "floors": 3,
+  "min_height": 0.0,
+  "roof": "flat",
+  "roof_height": 2.5,
+  "roof_overhang": 0.0,
+  "roof_color": "#c0bda8",
+  "style": "Mid-century brick library with white window surrounds; construction-era references",
+  "facades": [
+    {
+      "edge": -1,
+      "material": "Brick",
+      "color": "#b27b5d",
+      "window_spacing": 3.4,
+      "window_width": 2.2,
+      "window_height": 2.7,
+      "window_style": "ribbon",
+      "columns": 0,
+      "sunshade_depth": 0.0,
+      "vertical_fins": 0,
+      "window_floor_start": 0
+    }
+  ],
+  "entrances": [
+    {
+      "edge": 2,
+      "fraction": 0.5,
+      "width": 3.0,
+      "canopy": true
+    }
+  ],
+  "features": [],
+  "signage": "PRICE GILBERT LIBRARY",
+  "signage_height": 4.15,
+  "source": "reviewed-reference",
+  "confidence": 0.5,
+  "evidence": [
+    "https://commons.wikimedia.org/wiki/File:Price_Gilbert_Memorial_Library_under_renovation.jpg",
+    "https://commons.wikimedia.org/wiki/File:Price_Gilbert_Memorial_Library_renovations.jpg"
+  ]
+}

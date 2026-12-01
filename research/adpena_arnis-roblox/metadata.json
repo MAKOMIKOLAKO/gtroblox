@@ -1,0 +1,13 @@
+{
+  "url": "https://github.com/adpena/arnis-roblox",
+  "branch": "main",
+  "sha": "ff7984f990336da1d9f303d54b3f2e223bfdab35",
+  "license": {
+    "key": "apache-2.0",
+    "name": "Apache License 2.0",
+    "spdx_id": "Apache-2.0",
+    "url": "https://api.github.com/licenses/apache-2.0",
+    "node_id": "MDc6TGljZW5zZTI="
+  },
+  "description": "Real-world city compiler for Roblox \u2014 generate any location with high-fidelity rendering and gameplay"
+}

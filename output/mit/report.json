@@ -1,0 +1,42 @@
+{
+  "campus": "Massachusetts Institute of Technology, Cambridge",
+  "focus": "automatic central green",
+  "origin": {
+    "lat": 42.35660980776024,
+    "lon": -71.10000857422105
+  },
+  "radius_m": 200.0,
+  "studs_per_m": 3.5714285714,
+  "seed": 42,
+  "features": 675,
+  "buildings": 131,
+  "parts": 26878,
+  "terrain": {
+    "provider": "none",
+    "available": false,
+    "datum_m": 0.0
+  },
+  "architecture_sources": {
+    "osm": 122,
+    "fallback": 9,
+    "vision": 0,
+    "reviewed-reference": 0
+  },
+  "reference_images": 0,
+  "cache_hits": 0,
+  "downloads": 2,
+  "generation_seconds": 57.9,
+  "scene_sha256": "a8d8fefef65a2a9c61a36eab9be7d5e1365081725872e61b136c13c68f1a3724",
+  "visual_verification": {
+    "status": "unverified",
+    "reason": "Generation does not imply a renderer was run. See separate validation evidence if present."
+  },
+  "outputs": [
+    "campus.rbxlx",
+    "campus.rbxmx",
+    "default.project.json",
+    "scene.json",
+    "map.svg"
+  ],
+  "warnings": []
+}

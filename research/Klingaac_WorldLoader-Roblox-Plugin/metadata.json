@@ -1,0 +1,13 @@
+{
+  "url": "https://github.com/Klingaac/WorldLoader-Roblox-Plugin",
+  "branch": "main",
+  "sha": "87a34b0ad9f5d4d66e093cdc0e04ff189bf0db78",
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "spdx_id": "MIT",
+    "url": "https://api.github.com/licenses/mit",
+    "node_id": "MDc6TGljZW5zZTEz"
+  },
+  "description": "Plugin leveraging Openstreetmap and elevation data to generate terrain, buildings, roads and railways inside Roblox Studio"
+}

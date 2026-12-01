@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "before": {
+    "y": 70.53784942626953,
+    "x": -220.30714416503906,
+    "health": 100,
+    "z": 166.83250427246094,
+    "ground": "CampusSpawn"
+  },
+  "after": {
+    "y": 68.6888198852539,
+    "vertical_delta": -1.8407974243164062,
+    "health": 100,
+    "z": 166.83245849609375,
+    "humanoid_state": "Running",
+    "jump_rise": 7.25927734375,
+    "x": -199.13616943359375,
+    "displacement": 21.170974731445312
+  },
+  "screenshot": "output\\georgia-tech\\validation\\playtest\\character.jpg",
+  "criteria": {
+    "ground_hit_required": true,
+    "minimum_walk_studs": 12,
+    "minimum_jump_rise_studs": 2,
+    "max_vertical_drift_studs": 10
+  },
+  "note": "Actual Studio character smoke test. No sustained FPS or device profiling was performed."
+}

@@ -1,0 +1,94 @@
+{
+  "name": "CampusToRoblox",
+  "tree": {
+    "$className": "DataModel",
+    "Workspace": {
+      "$className": "Workspace",
+      "$properties": {
+        "StreamingEnabled": true,
+        "StreamingMinRadius": 128,
+        "StreamingTargetRadius": 768
+      },
+      "Camera": {
+        "$className": "Camera",
+        "$properties": {
+          "CFrame": [
+            -571.428571424,
+            674.2662999946059,
+            857.142857136,
+            0.8320502943378437,
+            0.269069117598525,
+            -0.48507125007266594,
+            0.0,
+            0.8744746321952062,
+            0.48507125007266594,
+            0.5547001962252291,
+            -0.4036036763977875,
+            0.7276068751089989
+          ],
+          "Focus": [
+            0.0,
+            102.83772857060586,
+            0.0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "FieldOfView": 70
+        }
+      },
+      "Campus": {
+        "$path": "campus.rbxmx"
+      }
+    },
+    "Lighting": {
+      "$className": "Lighting",
+      "$properties": {
+        "ClockTime": 14,
+        "Brightness": 2.5,
+        "GlobalShadows": true,
+        "Ambient": [
+          0.5529411764705883,
+          0.592156862745098,
+          0.6549019607843137
+        ],
+        "OutdoorAmbient": [
+          0.6627450980392157,
+          0.7019607843137254,
+          0.7450980392156863
+        ]
+      },
+      "CampusAtmosphere": {
+        "$className": "Atmosphere",
+        "$properties": {
+          "Density": 0.12,
+          "Haze": 0.4,
+          "Color": [
+            0.7843137254901961,
+            0.8627450980392157,
+            0.9176470588235294
+          ]
+        }
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "$properties": {
+        "CharacterWalkSpeed": 20,
+        "CameraMaxZoomDistance": 180
+      }
+    },
+    "StarterGui": {
+      "$className": "StarterGui",
+      "CampusGuide": {
+        "$path": "CampusGuide.client.luau"
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+.vendor/
+.tools/
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.env
+cache/
+research/**/*.html
+research/*.html
+research/**/tree.json
+research/**/README.md
+research/**/*.lua
+research/**/*.rs
+research/**/*.py
+research/**/Cargo.toml
+research/**/pyproject.toml
+research/**/LICENSE*
+research/*.response
+research/*.txt
+research/demo-*.json
+research/geocode-demo.json
+output/georgia-tech-replay/
+output/reproduced/
+# Large text exports are regenerated from the delivered snapshots and parameters.
+output/**/*.rbxlx
+output/**/*.rbxmx
+# Keep validation summaries for secondary runs, rather than duplicate scenes.
+output/mit/**
+!output/mit/report.json
+output/georgia-institute-of-technology/**
+!output/georgia-institute-of-technology/report.json

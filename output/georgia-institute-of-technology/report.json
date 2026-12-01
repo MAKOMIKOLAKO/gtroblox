@@ -1,0 +1,46 @@
+{
+  "campus": "Georgia Institute of Technology",
+  "focus": "automatic central green",
+  "origin": {
+    "lat": 33.77466235077328,
+    "lon": -84.39732909908476
+  },
+  "radius_m": 600,
+  "studs_per_m": 3.5714285714,
+  "seed": 42,
+  "features": 2543,
+  "buildings": 262,
+  "parts": 53074,
+  "terrain": {
+    "provider": "terrarium",
+    "available": true,
+    "datum_m": 273.0555625527471
+  },
+  "architecture_sources": {
+    "osm": 52,
+    "fallback": 210,
+    "vision": 0,
+    "reviewed-reference": 0
+  },
+  "reference_images": 16,
+  "cache_hits": 26,
+  "downloads": 25,
+  "vision": {
+    "model": null,
+    "failure": null
+  },
+  "generation_seconds": 191.74,
+  "scene_sha256": "442eb91f926b05f158bc0e0b92e427da6c6f443aecf83cde45369a1d71eb0bff",
+  "visual_verification": {
+    "status": "unverified",
+    "reason": "Generation does not imply a renderer was run. See separate validation evidence if present."
+  },
+  "outputs": [
+    "campus.rbxlx",
+    "campus.rbxmx",
+    "default.project.json",
+    "scene.json",
+    "map.svg"
+  ],
+  "warnings": []
+}

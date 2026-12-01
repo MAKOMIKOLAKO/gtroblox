@@ -1,0 +1,73 @@
+{
+  "campus": "Georgia Institute of Technology",
+  "focus": "Tech Green",
+  "origin": {
+    "lat": 33.77466235077328,
+    "lon": -84.39732909908476
+  },
+  "radius_m": 650.0,
+  "studs_per_m": 3.5714285714,
+  "seed": 42,
+  "features": 2882,
+  "buildings": 291,
+  "parts": 59558,
+  "terrain": {
+    "provider": "terrarium",
+    "available": true,
+    "datum_m": 268.50893923571886
+  },
+  "architecture_sources": {
+    "osm": 60,
+    "fallback": 225,
+    "vision": 0,
+    "reviewed-reference": 6,
+    "external-gis": 0
+  },
+  "reference_images": 14,
+  "cache_hits": 33,
+  "downloads": 0,
+  "vision": {
+    "model": null,
+    "failure": null
+  },
+  "generation_seconds": 101.66,
+  "scene_sha256": "cf73eab02233d66cc2a63a2e0cf6886e6c8308452c86eae432aaea4e09f31f5e",
+  "visual_verification": {
+    "status": "inspected",
+    "renderer": "Roblox Studio MCP",
+    "landmark_viewpoints": 14,
+    "quantitative_acceptance": false,
+    "evidence": "validation/render-report.json",
+    "playtest_passed": true
+  },
+  "outputs": [
+    "campus.rbxlx",
+    "campus.rbxmx",
+    "default.project.json",
+    "scene.json",
+    "map.svg"
+  ],
+  "warnings": [],
+  "validation": {
+    "pytest_passed": 26,
+    "offline_replay_identical": true,
+    "offline_replay_downloads": 0,
+    "native_build": "Rojo 7.7.1 successful",
+    "footprint_metrics": "validation/geometric-metrics.json",
+    "live_vision_failure": "Configured key returned HTTP 401 in earlier recorded attempts; final demo uses six reviewed specifications."
+  },
+  "artifact_checksums": {
+    "campus.rbxl": {
+      "bytes": 1732056,
+      "sha256": "2f69def218443a7c9a0eadeb62e430efeb19d228aa6bca4dd17f7f7241617d0c"
+    },
+    "campus.rbxlx": {
+      "bytes": 50780720,
+      "sha256": "d4b8fa760409f139abcf38e55cfe4fd5e8302c333d457ec44ff36154eccaaba0"
+    },
+    "campus.rbxmx": {
+      "bytes": 50777013,
+      "sha256": "d07a1165b35761994046021282bf357739c0a8b229730fdffe897ef0ac9a77b8"
+    }
+  }
+}

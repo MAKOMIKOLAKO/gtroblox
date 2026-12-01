@@ -1,0 +1,209 @@
+{
+  "schema_version": "1.0",
+  "building_id": "relation/3178620",
+  "name": "Dorothy Murray Crosland Tower",
+  "height": 29.0,
+  "floors": 7,
+  "min_height": 0.0,
+  "roof": "flat",
+  "roof_height": 2.5,
+  "roof_overhang": 0.0,
+  "roof_color": "#737d80",
+  "style": "Tall brick library tower with vertical glazed bays and silver fins",
+  "facades": [
+    {
+      "edge": -1,
+      "material": "Brick",
+      "color": "#9d6853",
+      "window_spacing": 3.4,
+      "window_width": 1.7,
+      "window_height": 1.8,
+      "window_style": "none",
+      "columns": 0,
+      "sunshade_depth": 0.0,
+      "vertical_fins": 0,
+      "window_floor_start": 0
+    },
+    {
+      "edge": 0,
+      "material": "Glass",
+      "color": "#71939e",
+      "window_spacing": 2.8,
+      "window_width": 2.5,
+      "window_height": 3.3,
+      "window_style": "curtain",
+      "columns": 0,
+      "sunshade_depth": 0.0,
+      "vertical_fins": 4,
+      "window_floor_start": 0
+    },
+    {
+      "edge": 4,
+      "material": "Glass",
+      "color": "#71939e",
+      "window_spacing": 2.8,
+      "window_width": 2.5,
+      "window_height": 3.3,
+      "window_style": "curtain",
+      "columns": 0,
+      "sunshade_depth": 0.0,
+      "vertical_fins": 4,
+      "window_floor_start": 0
+    },
+    {
+      "edge": 8,
+      "material": "Glass",
+      "color": "#71939e",
+      "window_spacing": 2.8,
+      "window_width": 2.5,
+      "window_height": 3.3,
+      "window_style": "curtain",
+      "columns": 0,
+      "sunshade_depth": 0.0,
+      "vertical_fins": 4,
+      "window_floor_start": 0
+    },
+    {
+      "edge": 9,
+      "material": "Glass",
+      "color": "#71939e",
+      "window_spacing": 2.8,
+      "window_width": 2.5,
+      "window_height": 3.3,
+      "window_style": "curtain",
+      "columns": 0,
+      "sunshade_depth": 0.0,
+      "vertical_fins": 4,
+      "window_floor_start": 0
+    },
+    {
+      "edge": 13,
+      "material": "Glass",
+      "color": "#71939e",
+      "window_spacing": 2.8,
+      "window_width": 2.5,
+      "window_height": 3.3,
+      "window_style": "curtain",
+      "columns": 0,
+      "sunshade_depth": 0.0,
+      "vertical_fins": 4,
+      "window_floor_start": 0
+    },
+    {
+      "edge": 17,
+      "material": "Glass",
+      "color": "#71939e",
+      "window_spacing": 2.8,
+      "window_width": 2.5,
+      "window_height": 3.3,
+      "window_style": "curtain",
+      "columns": 0,
+      "sunshade_depth": 0.0,
+      "vertical_fins": 4,
+      "window_floor_start": 0
+    },
+    {
+      "edge": 18,
+      "material": "Glass",
+      "color": "#71939e",
+      "window_spacing": 2.8,
+      "window_width": 2.5,
+      "window_height": 3.3,
+      "window_style": "curtain",
+      "columns": 0,
+      "sunshade_depth": 0.0,
+      "vertical_fins": 4,
+      "window_floor_start": 0
+    },
+    {
+      "edge": 22,
+      "material": "Glass",
+      "color": "#71939e",
+      "window_spacing": 2.8,
+      "window_width": 2.5,
+      "window_height": 3.3,
+      "window_style": "curtain",
+      "columns": 0,
+      "sunshade_depth": 0.0,
+      "vertical_fins": 4,
+      "window_floor_start": 0
+    },
+    {
+      "edge": 26,
+      "material": "Glass",
+      "color": "#71939e",
+      "window_spacing": 2.8,
+      "window_width": 2.5,
+      "window_height": 3.3,
+      "window_style": "curtain",
+      "columns": 0,
+      "sunshade_depth": 0.0,
+      "vertical_fins": 4,
+      "window_floor_start": 0
+    },
+    {
+      "edge": 27,
+      "material": "Glass",
+      "color": "#71939e",
+      "window_spacing": 2.8,
+      "window_width": 2.5,
+      "window_height": 3.3,
+      "window_style": "curtain",
+      "columns": 0,
+      "sunshade_depth": 0.0,
+      "vertical_fins": 4,
+      "window_floor_start": 0
+    },
+    {
+      "edge": 31,
+      "material": "Glass",
+      "color": "#71939e",
+      "window_spacing": 2.8,
+      "window_width": 2.5,
+      "window_height": 3.3,
+      "window_style": "curtain",
+      "columns": 0,
+      "sunshade_depth": 0.0,
+      "vertical_fins": 4,
+      "window_floor_start": 0
+    },
+    {
+      "edge": 35,
+      "material": "Glass",
+      "color": "#71939e",
+      "window_spacing": 2.8,
+      "window_width": 2.5,
+      "window_height": 3.3,
+      "window_style": "curtain",
+      "columns": 0,
+      "sunshade_depth": 0.0,
+      "vertical_fins": 4,
+      "window_floor_start": 0
+    }
+  ],
+  "entrances": [
+    {
+      "edge": 27,
+      "fraction": 0.5,
+      "width": 3.0,
+      "canopy": true
+    }
+  ],
+  "features": [
+    {
+      "kind": "parapet",
+      "x": 0.5,
+      "z": 0.5,
+      "width": 4.0,
+      "height": 0.8
+    }
+  ],
+  "signage": "CROSLAND TOWER",
+  "signage_height": 4.15,
+  "source": "reviewed-reference",
+  "confidence": 0.65,
+  "evidence": [
+    "https://commons.wikimedia.org/wiki/File:Crosland_Tower.jpg",
+    "https://commons.wikimedia.org/wiki/File:Crosland_Tower_at_night.jpg"
+  ]
+}

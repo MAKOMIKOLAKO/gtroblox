@@ -1,0 +1,13 @@
+{
+  "url": "https://github.com/louis-e/arnis",
+  "branch": "main",
+  "sha": "996368a5a9e82113e81799a536bfd84764e6a86a",
+  "license": {
+    "key": "apache-2.0",
+    "name": "Apache License 2.0",
+    "spdx_id": "Apache-2.0",
+    "url": "https://api.github.com/licenses/apache-2.0",
+    "node_id": "MDc6TGljZW5zZTI="
+  },
+  "description": "Generate any location from the real world in Minecraft with a high level of detail."
+}

@@ -1,0 +1,112 @@
+{"time": "2026-11-30T23:17:18Z", "level": "ERROR", "event": "generation_failed", "detail": "[Errno 2] No such file or directory: 'research\\\\demo-source.json'"}
+{"time": "2026-11-30T23:17:37Z", "level": "INFO", "event": "terrain_acquisition"}
+{"time": "2026-11-30T23:17:39Z", "level": "INFO", "event": "download", "source": "s3.amazonaws.com", "bytes": 96739}
+{"time": "2026-11-30T23:17:40Z", "level": "INFO", "event": "download", "source": "s3.amazonaws.com", "bytes": 100376}
+{"time": "2026-11-30T23:17:41Z", "level": "INFO", "event": "download", "source": "s3.amazonaws.com", "bytes": 96818}
+{"time": "2026-11-30T23:17:42Z", "level": "INFO", "event": "download", "source": "s3.amazonaws.com", "bytes": 97767}
+{"time": "2026-11-30T23:17:42Z", "level": "INFO", "event": "features_acquired", "detail": "2882 geographic features; 291 buildings"}
+{"time": "2026-11-30T23:17:42Z", "level": "INFO", "event": "reference_retrieval", "building_id": "relation/3178622", "detail": "G. Wayne Clough Undergraduate Learning Commons"}
+{"time": "2026-11-30T23:17:42Z", "level": "INFO", "event": "download", "source": "www.wikidata.org", "bytes": 8079}
+{"time": "2026-11-30T23:17:42Z", "level": "INFO", "event": "download", "source": "commons.wikimedia.org", "bytes": 3319}
+{"time": "2026-11-30T23:17:44Z", "level": "INFO", "event": "download", "source": "commons.wikimedia.org", "bytes": 16786}
+{"time": "2026-11-30T23:17:44Z", "level": "INFO", "event": "download", "source": "commons.wikimedia.org", "bytes": 18620}
+{"time": "2026-11-30T23:17:44Z", "level": "INFO", "event": "reference_retrieval", "building_id": "way/42706709", "detail": "Lettie Pate Whithead Evans Administration Building"}
+{"time": "2026-11-30T23:17:45Z", "level": "INFO", "event": "download", "source": "commons.wikimedia.org", "bytes": 20}
+{"time": "2026-11-30T23:17:46Z", "level": "INFO", "event": "download", "source": "commons.wikimedia.org", "bytes": 21787}
+{"time": "2026-11-30T23:17:47Z", "level": "INFO", "event": "download", "source": "commons.wikimedia.org", "bytes": 21830}
+{"time": "2026-11-30T23:17:47Z", "level": "INFO", "event": "download", "source": "upload.wikimedia.org", "bytes": 60007}
+{"time": "2026-11-30T23:17:48Z", "level": "WARNING", "event": "vision_fallback", "building_id": "way/42706709", "detail": "HTTPError"}
+{"time": "2026-11-30T23:17:48Z", "level": "INFO", "event": "reference_retrieval", "building_id": "way/28951319", "detail": "Tech Tower"}
+{"time": "2026-11-30T23:17:48Z", "level": "WARNING", "event": "vision_fallback", "building_id": "way/28951319", "detail": "HTTPError"}
+{"time": "2026-11-30T23:17:48Z", "level": "INFO", "event": "reference_retrieval", "building_id": "relation/3178630", "detail": "Price Gilbert Memorial Library"}
+{"time": "2026-11-30T23:17:49Z", "level": "INFO", "event": "download", "source": "commons.wikimedia.org", "bytes": 18497}
+{"time": "2026-11-30T23:17:50Z", "level": "INFO", "event": "download", "source": "commons.wikimedia.org", "bytes": 16872}
+{"time": "2026-11-30T23:17:51Z", "level": "INFO", "event": "download", "source": "upload.wikimedia.org", "bytes": 278559}
+{"time": "2026-11-30T23:17:52Z", "level": "INFO", "event": "download", "source": "commons.wikimedia.org", "bytes": 17645}
+{"time": "2026-11-30T23:17:52Z", "level": "WARNING", "event": "vision_fallback", "building_id": "relation/3178630", "detail": "HTTPError"}
+{"time": "2026-11-30T23:17:52Z", "level": "INFO", "event": "reference_retrieval", "building_id": "relation/3178620", "detail": "Dorothy Murray Crosland Tower"}
+{"time": "2026-11-30T23:17:53Z", "level": "INFO", "event": "download", "source": "commons.wikimedia.org", "bytes": 14208}
+{"time": "2026-11-30T23:18:00Z", "level": "INFO", "event": "download", "source": "commons.wikimedia.org", "bytes": 15338}
+{"time": "2026-11-30T23:18:01Z", "level": "INFO", "event": "download", "source": "upload.wikimedia.org", "bytes": 196629}
+{"time": "2026-11-30T23:18:02Z", "level": "INFO", "event": "download", "source": "commons.wikimedia.org", "bytes": 17967}
+{"time": "2026-11-30T23:18:03Z", "level": "INFO", "event": "download", "source": "commons.wikimedia.org", "bytes": 16924}
+{"time": "2026-11-30T23:18:03Z", "level": "WARNING", "event": "vision_fallback", "building_id": "relation/3178620", "detail": "HTTPError"}
+{"time": "2026-11-30T23:18:03Z", "level": "INFO", "event": "reference_retrieval", "building_id": "way/42706123", "detail": "Christopher W. Klaus Advanced Computing Building"}
+{"time": "2026-11-30T23:18:04Z", "level": "INFO", "event": "download", "source": "www.wikidata.org", "bytes": 7185}
+{"time": "2026-11-30T23:18:04Z", "level": "INFO", "event": "download", "source": "commons.wikimedia.org", "bytes": 4073}
+{"time": "2026-11-30T23:18:05Z", "level": "INFO", "event": "download", "source": "commons.wikimedia.org", "bytes": 10416}
+{"time": "2026-11-30T23:18:06Z", "level": "INFO", "event": "download", "source": "commons.wikimedia.org", "bytes": 17521}
+{"time": "2026-11-30T23:18:06Z", "level": "INFO", "event": "download", "source": "upload.wikimedia.org", "bytes": 205259}
+{"time": "2026-11-30T23:18:07Z", "level": "INFO", "event": "download", "source": "commons.wikimedia.org", "bytes": 24003}
+{"time": "2026-11-30T23:18:11Z", "level": "WARNING", "event": "reference_unavailable", "building_id": "way/42706123", "detail": "Download failed: https://upload.wikimedia.org/wikipedia/commons/e/ec/Georgia_Tech_Campus.JPG: HTTP Error 429: Too many requests (f061ab2)"}
+{"time": "2026-11-30T23:18:11Z", "level": "WARNING", "event": "vision_fallback", "building_id": "way/42706123", "detail": "HTTPError"}
+{"time": "2026-11-30T23:18:12Z", "level": "INFO", "event": "geometry_generation"}
+{"time": "2026-11-30T23:18:17Z", "level": "ERROR", "event": "generation_failed", "detail": "Instance budget exceeded; reduce --radius or use --detail low"}
+{"time": "2026-11-30T23:20:32Z", "level": "INFO", "event": "terrain_acquisition"}
+{"time": "2026-11-30T23:20:32Z", "level": "INFO", "event": "features_acquired", "detail": "2882 geographic features; 291 buildings"}
+{"time": "2026-11-30T23:20:32Z", "level": "INFO", "event": "reference_retrieval", "building_id": "relation/3178622", "detail": "G. Wayne Clough Undergraduate Learning Commons"}
+{"time": "2026-11-30T23:20:33Z", "level": "INFO", "event": "download", "source": "thumb.wikimedia.org", "bytes": 159516}
+{"time": "2026-11-30T23:20:34Z", "level": "INFO", "event": "download", "source": "thumb.wikimedia.org", "bytes": 183560}
+{"time": "2026-11-30T23:20:34Z", "level": "WARNING", "event": "vision_fallback", "building_id": "relation/3178622", "detail": "HTTPError HTTP 401"}
+{"time": "2026-11-30T23:20:34Z", "level": "INFO", "event": "reference_retrieval", "building_id": "way/42706709", "detail": "Lettie Pate Whithead Evans Administration Building"}
+{"time": "2026-11-30T23:20:35Z", "level": "INFO", "event": "download", "source": "thumb.wikimedia.org", "bytes": 150454}
+{"time": "2026-11-30T23:20:35Z", "level": "INFO", "event": "download", "source": "thumb.wikimedia.org", "bytes": 278477}
+{"time": "2026-11-30T23:20:35Z", "level": "INFO", "event": "reference_retrieval", "building_id": "way/28951319", "detail": "Tech Tower"}
+{"time": "2026-11-30T23:20:35Z", "level": "INFO", "event": "reference_retrieval", "building_id": "relation/3178630", "detail": "Price Gilbert Memorial Library"}
+{"time": "2026-11-30T23:20:36Z", "level": "INFO", "event": "download", "source": "thumb.wikimedia.org", "bytes": 162261}
+{"time": "2026-11-30T23:20:37Z", "level": "INFO", "event": "download", "source": "thumb.wikimedia.org", "bytes": 155235}
+{"time": "2026-11-30T23:20:37Z", "level": "INFO", "event": "reference_retrieval", "building_id": "relation/3178620", "detail": "Dorothy Murray Crosland Tower"}
+{"time": "2026-11-30T23:20:37Z", "level": "INFO", "event": "download", "source": "thumb.wikimedia.org", "bytes": 358990}
+{"time": "2026-11-30T23:20:37Z", "level": "INFO", "event": "reference_retrieval", "building_id": "way/42706123", "detail": "Christopher W. Klaus Advanced Computing Building"}
+{"time": "2026-11-30T23:20:38Z", "level": "INFO", "event": "download", "source": "thumb.wikimedia.org", "bytes": 411186}
+{"time": "2026-11-30T23:20:39Z", "level": "INFO", "event": "download", "source": "thumb.wikimedia.org", "bytes": 219508}
+{"time": "2026-11-30T23:20:39Z", "level": "INFO", "event": "reference_retrieval", "building_id": "relation/3178621", "detail": "John Lewis Student Center"}
+{"time": "2026-11-30T23:20:40Z", "level": "INFO", "event": "download", "source": "commons.wikimedia.org", "bytes": 17068}
+{"time": "2026-11-30T23:20:40Z", "level": "INFO", "event": "download", "source": "upload.wikimedia.org", "bytes": 62880}
+{"time": "2026-11-30T23:20:41Z", "level": "INFO", "event": "download", "source": "commons.wikimedia.org", "bytes": 20133}
+{"time": "2026-11-30T23:20:42Z", "level": "INFO", "event": "download", "source": "commons.wikimedia.org", "bytes": 23729}
+{"time": "2026-11-30T23:20:43Z", "level": "INFO", "event": "download", "source": "thumb.wikimedia.org", "bytes": 413356}
+{"time": "2026-11-30T23:20:43Z", "level": "INFO", "event": "reference_retrieval", "building_id": "way/43332730", "detail": "Robert H. Ferst Center for the Arts"}
+{"time": "2026-11-30T23:20:43Z", "level": "INFO", "event": "download", "source": "www.wikidata.org", "bytes": 7915}
+{"time": "2026-11-30T23:20:44Z", "level": "INFO", "event": "download", "source": "commons.wikimedia.org", "bytes": 7221}
+{"time": "2026-11-30T23:20:44Z", "level": "INFO", "event": "download", "source": "commons.wikimedia.org", "bytes": 16849}
+{"time": "2026-11-30T23:20:45Z", "level": "INFO", "event": "download", "source": "thumb.wikimedia.org", "bytes": 243035}
+{"time": "2026-11-30T23:20:45Z", "level": "INFO", "event": "download", "source": "thumb.wikimedia.org", "bytes": 168671}
+{"time": "2026-11-30T23:20:46Z", "level": "INFO", "event": "geometry_generation"}
+{"time": "2026-11-30T23:22:50Z", "level": "INFO", "event": "generation_complete", "detail": "77433 parts -> output\\georgia-tech\\campus.rbxlx"}
+{"time": "2026-11-30T23:36:45Z", "level": "INFO", "event": "terrain_acquisition"}
+{"time": "2026-11-30T23:36:45Z", "level": "INFO", "event": "features_acquired", "detail": "2882 geographic features; 291 buildings"}
+{"time": "2026-11-30T23:36:45Z", "level": "INFO", "event": "reference_retrieval", "building_id": "relation/3178622", "detail": "G. Wayne Clough Undergraduate Learning Commons"}
+{"time": "2026-11-30T23:36:45Z", "level": "INFO", "event": "reference_retrieval", "building_id": "way/42706709", "detail": "Lettie Pate Whithead Evans Administration Building"}
+{"time": "2026-11-30T23:36:45Z", "level": "INFO", "event": "reference_retrieval", "building_id": "way/28951319", "detail": "Tech Tower"}
+{"time": "2026-11-30T23:36:45Z", "level": "INFO", "event": "reference_retrieval", "building_id": "relation/3178630", "detail": "Price Gilbert Memorial Library"}
+{"time": "2026-11-30T23:36:45Z", "level": "INFO", "event": "reference_retrieval", "building_id": "relation/3178620", "detail": "Dorothy Murray Crosland Tower"}
+{"time": "2026-11-30T23:36:45Z", "level": "INFO", "event": "reference_retrieval", "building_id": "way/42706123", "detail": "Christopher W. Klaus Advanced Computing Building"}
+{"time": "2026-11-30T23:36:45Z", "level": "INFO", "event": "reference_retrieval", "building_id": "relation/3178621", "detail": "John Lewis Student Center"}
+{"time": "2026-11-30T23:36:45Z", "level": "INFO", "event": "reference_retrieval", "building_id": "way/43332730", "detail": "Robert H. Ferst Center for the Arts"}
+{"time": "2026-11-30T23:36:46Z", "level": "INFO", "event": "geometry_generation"}
+{"time": "2026-11-30T23:38:30Z", "level": "INFO", "event": "generation_complete", "detail": "77993 parts -> output\\georgia-tech\\campus.rbxlx"}
+{"time": "2026-11-30T23:39:43Z", "level": "INFO", "event": "terrain_acquisition"}
+{"time": "2026-11-30T23:39:43Z", "level": "INFO", "event": "features_acquired", "detail": "2882 geographic features; 291 buildings"}
+{"time": "2026-11-30T23:39:43Z", "level": "INFO", "event": "reference_retrieval", "building_id": "relation/3178622", "detail": "G. Wayne Clough Undergraduate Learning Commons"}
+{"time": "2026-11-30T23:39:44Z", "level": "INFO", "event": "reference_retrieval", "building_id": "way/42706709", "detail": "Lettie Pate Whithead Evans Administration Building"}
+{"time": "2026-11-30T23:39:44Z", "level": "INFO", "event": "reference_retrieval", "building_id": "way/28951319", "detail": "Tech Tower"}
+{"time": "2026-11-30T23:39:44Z", "level": "INFO", "event": "reference_retrieval", "building_id": "relation/3178630", "detail": "Price Gilbert Memorial Library"}
+{"time": "2026-11-30T23:39:44Z", "level": "INFO", "event": "reference_retrieval", "building_id": "relation/3178620", "detail": "Dorothy Murray Crosland Tower"}
+{"time": "2026-11-30T23:39:44Z", "level": "INFO", "event": "reference_retrieval", "building_id": "way/42706123", "detail": "Christopher W. Klaus Advanced Computing Building"}
+{"time": "2026-11-30T23:39:44Z", "level": "INFO", "event": "reference_retrieval", "building_id": "relation/3178621", "detail": "John Lewis Student Center"}
+{"time": "2026-11-30T23:39:44Z", "level": "INFO", "event": "reference_retrieval", "building_id": "way/43332730", "detail": "Robert H. Ferst Center for the Arts"}
+{"time": "2026-11-30T23:39:44Z", "level": "INFO", "event": "geometry_generation"}
+{"time": "2026-11-30T23:41:19Z", "level": "INFO", "event": "generation_complete", "detail": "59558 parts -> output\\georgia-tech\\campus.rbxlx"}
+{"time": "2026-11-30T23:44:48Z", "level": "INFO", "event": "terrain_acquisition"}
+{"time": "2026-11-30T23:44:48Z", "level": "INFO", "event": "features_acquired", "detail": "2882 geographic features; 291 buildings"}
+{"time": "2026-11-30T23:44:48Z", "level": "INFO", "event": "reference_retrieval", "building_id": "relation/3178622", "detail": "G. Wayne Clough Undergraduate Learning Commons"}
+{"time": "2026-11-30T23:44:48Z", "level": "INFO", "event": "reference_retrieval", "building_id": "way/42706709", "detail": "Lettie Pate Whithead Evans Administration Building"}
+{"time": "2026-11-30T23:44:48Z", "level": "INFO", "event": "reference_retrieval", "building_id": "way/28951319", "detail": "Tech Tower"}
+{"time": "2026-11-30T23:44:48Z", "level": "INFO", "event": "reference_retrieval", "building_id": "relation/3178630", "detail": "Price Gilbert Memorial Library"}
+{"time": "2026-11-30T23:44:48Z", "level": "INFO", "event": "reference_retrieval", "building_id": "relation/3178620", "detail": "Dorothy Murray Crosland Tower"}
+{"time": "2026-11-30T23:44:48Z", "level": "INFO", "event": "reference_retrieval", "building_id": "way/42706123", "detail": "Christopher W. Klaus Advanced Computing Building"}
+{"time": "2026-11-30T23:44:48Z", "level": "INFO", "event": "reference_retrieval", "building_id": "relation/3178621", "detail": "John Lewis Student Center"}
+{"time": "2026-11-30T23:44:48Z", "level": "INFO", "event": "reference_retrieval", "building_id": "way/43332730", "detail": "Robert H. Ferst Center for the Arts"}
+{"time": "2026-11-30T23:44:49Z", "level": "INFO", "event": "geometry_generation"}
+{"time": "2026-11-30T23:46:24Z", "level": "INFO", "event": "generation_complete", "detail": "59558 parts -> output\\georgia-tech\\campus.rbxlx"}
